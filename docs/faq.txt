@@ -1,0 +1,8 @@
+Q: What is MCP?
+A: MCP (Model Context Protocol) enables external tools and APIs to be integrated with LLM applications for dynamic, real-world data access.
+
+Q: How does LangGraph interact with MCP?
+A: LangGraph uses MCP adapters to incorporate external tool calls into agent workflows, allowing modular and scalable tool invocation.
+
+Q: What kind of MCP servers can I connect?
+A: Examples include weather, filesystem, database, and custom API servers.

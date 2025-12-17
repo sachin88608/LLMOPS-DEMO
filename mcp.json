@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "weather": {
+      "command": "python",
+      "args": ["weather_mcp_server.py"],
+      "env": {
+        "API_KEY": "42f8e8a77e5ff83cca24c94e120c9247"
+      }
+    }
+  }
+}

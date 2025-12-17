@@ -1,0 +1,7 @@
+langchain
+langgraph
+streamlit
+python-dotenv
+langsmith
+langchain-groq
+langchain-mcp-adapters

@@ -1,0 +1,5 @@
+Project Name: LLM-Integration
+Objective: Integrate large language models with MCP servers for intelligent automation.
+Deadline: End of Q1 2026.
+Description: This project aims to build a scalable LLM app using LangGraph, MCP servers for tools, and a Streamlit UI.
+Team: AI Engineers, Data Scientists, DevOps.
